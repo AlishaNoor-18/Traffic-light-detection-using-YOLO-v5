@@ -24,7 +24,6 @@ The app is designed to detect **Green, Yellow, and Red traffic lights** directly
 <p align="center">
   <img src="screenshots/g.png"  width="250"/>
   <img src="screenshots/r.png"  width="250"/>
-  <img src="C:\Users\USER\Downloads\green.png" width="250"/>
   <img src="screenshots/y.png"  width="250"/>
 </p>
 
